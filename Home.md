@@ -35,12 +35,31 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 ## 0x02 - Send battery voltage
 ### Header - 0x F5 02 02 F9
 ### Payload:
-* Data Value (float - 4bytes)
+* Battery Voltage in mV (uint16- 2bytes)
+
+## 0x03 - Send file header
+### Header - 0x F5 03 04 FC
+### Payload:
+* File length (uint32 - 4bytes)
 
 ## 0x04 - Send data value 
 ### Header - 0x F5 04 04 FD
 ### Payload:
 * Data Value (float - 4bytes)
+
+## 0x05 - Send end of file
+### Header - 0x F5 05 00 FA
+### Payload:
+* None
+
+## 0x06 - Send status 
+### Header - 0x F5 06 01 FC
+### Payload:
+* Status Byte (char - 1byte)
+** Bit 0 - is armed for launch
+** Bit 1 - is recording
+
+
 
 
 
