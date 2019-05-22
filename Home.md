@@ -1,0 +1,51 @@
+# FlightSketch BLE Connections
+
+Service:          Nordic UART,      UUID=6E400001-B5A3-F393-E0A9-E50E24DCCA9E
+
+Characteristic:   Nordic UART TX,   UUID=6E400003-B5A3-F393-E0A9-E50E24DCCA9E
+
+# FlightSketch Packet Structure:
+
+Header - 4 bytes
+
+Start Byte -      1 byte, 0xF5
+Packet Type -     1 byte
+Payload Length -  1 byte
+Header Checksum - 1 byte
+
+Payload - 0 or 2 to 256 bytes
+
+Data -     0 to 255 bytes
+Checksum - 1 byte
+
+
+Packets are formed with a header plus an optional data payload.
+Command packets do not require data and the payload portion is not included
+Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, payload checksum is sum of full header plus data payload.
+
+# Packet types:
+
+## 0x01 - Live data 
+### Header - 0x F5 01 0C 02
+### Payload:
+* Current Altitude (float - 4bytes)
+* Max Altitude (float - 4bytes)
+* Current Temp (float - 4bytes)
+
+## 0x02 - Send battery voltage
+### Header - 0x F5 02 02 F9
+### Payload:
+* Data Value (float - 4bytes)
+
+## 0x04 - Send data value 
+### Header - 0x F5 04 04 FD
+### Payload:
+* Data Value (float - 4bytes)
+
+
+
+
+
+
+
+
