@@ -59,6 +59,12 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 ** Bit 0 - is armed for launch
 ** Bit 1 - is recording
 
+## 0x07 - Send data long format 
+### Header - 0x F5 07 XX XX
+### Payload:
+* Packet ID (uint32 - 4bytes)
+* Data values, variable length array (float - 4bytes)
+
 ## 0xF1 - Arm for launch
 ### Header - 0x F5 F1 00 E6
 ### Payload:
