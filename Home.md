@@ -89,6 +89,11 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 ### Payload:
 * File length (uint32 - 4bytes)
 
+## 0x09 - Send Firmware ID
+### Header - 0x F5 0A 04 03
+### Payload:
+* File length (uint32 - 4bytes)
+
 ## 0xF1 - Arm for launch
 ### Header - 0x F5 F1 00 E6
 ### Payload:
