@@ -109,6 +109,10 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 ### Payload:
 * None
 
+## 0xF6 - Power Off
+### Header - 0x F5 F6 00 EB
+### Payload:
+* None
 
 
 
