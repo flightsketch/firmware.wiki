@@ -23,7 +23,7 @@ Packets are formed with a header plus an optional data payload.
 Command packets do not require data and the payload portion is not included
 Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, payload checksum is sum of full header plus data payload.
 
-# Packet types:
+# Packet types - Tx:
 
 ## 0x01 - Live data 
 ### Header - 0x F5 01 0C 02
@@ -89,10 +89,20 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 ### Payload:
 * File length (uint32 - 4bytes)
 
-## 0x09 - Send Firmware ID
+## 0x0A - Send Firmware ID
 ### Header - 0x F5 0A 04 03
 ### Payload:
 * File length (uint32 - 4bytes)
+
+## 0x0B - Send Continuity
+### Header - 0x F5 0B 04 04
+### Payload:
+* Output 1 Resistance (mOhm) (int16 - 2bytes)
+* Output 2 Resistance (mOhm) (int16 - 2bytes)
+
+
+
+# Packet types - Rx:
 
 ## 0xF1 - Arm for launch
 ### Header - 0x F5 F1 00 E6
