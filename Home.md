@@ -100,6 +100,11 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 * Output 1 Resistance (mOhm) (int16 - 2bytes)
 * Output 2 Resistance (mOhm) (int16 - 2bytes)
 
+## 0x09 - Send file header (Sport files)
+### Header - 0x F5 0C 04 05
+### Payload:
+* File length (uint32 - 4bytes)
+
 
 
 # Packet types - Rx:
