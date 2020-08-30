@@ -129,6 +129,38 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 ### Payload:
 * None
 
+## 0xF7 - Test Ch1 Output
+### Header - 0x F5 F7 00 EC
+### Payload:
+* None
 
+## 0xF8 - Test Ch2 Output
+### Header - 0x F5 F8 00 ED
+### Payload:
+* None
 
+## 0xF9 - Set Main Altitude
+### Header - 0x F5 F9 00 EE
+### Payload: 
+* Main Deployment Altitude (uint16 - 2bytes)
+
+## 0xFA - Cal CH1 Low
+### Header - 0x F5 FA 00 EF
+### Payload:
+* None
+
+## 0xFB - Cal CH2 Low
+### Header - 0x F5 FB 00 F0
+### Payload:
+* None
+
+## 0xFC - Cal CH1 High
+### Header - 0x F5 FC 00 F1
+### Payload:
+* None
+
+## 0xFD - Cal CH2 High
+### Header - 0x F5 FD 00 F2
+### Payload:
+* None
 
