@@ -106,7 +106,7 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 * File length (uint32 - 4bytes)
 
 ## 0x0D - Send tilt 
-### Header - 0x F5 0D 04 06
+### Header - 0x F5 0D 14 16
 ### Payload:
 * Cosine of tilt estimate (float - 4bytes)
 * Quaternion of rotation from vertical (4 floats - 16bytes
