@@ -111,6 +111,12 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 * Cosine of tilt estimate (float - 4bytes)
 * Quaternion of rotation from vertical (4 floats - 16bytes
 
+## 0x0D - Send deployment settings 
+### Header - 0x F5 0E 04 7
+### Payload:
+* Cosine of tilt estimate (float - 4bytes)
+* Quaternion of rotation from vertical (4 floats - 16bytes
+
 
 # Packet types - Rx:
 
