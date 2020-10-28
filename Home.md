@@ -174,3 +174,8 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 ### Payload:
 * None
 
+## 0xFD - Set Vertical
+### Header - 0x F5 FE 00 F3
+### Payload:
+* None
+
