@@ -66,23 +66,8 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 * Data values, variable length array (float - 4bytes)
 
 ## 0x08 - Send GPS data 
-### Header - 0x F5 08 1E 1B
+### Header - 0x F5 08 12 0F
 ### Payload:
-* Device ID
-* Time
-* Fix Type
-* Num Sats
-* Lat
-* Lon
-* Alt
-* Ground Spd
-* Vertical Spd
-* Heading
-* Battery V
-* Status Flags
-### Optional:
-* LoRa RSSI
-* LoRa SNR
 
 ## 0x09 - Send file header (Alt & accel files)
 ### Header - 0x F5 09 04 02
@@ -115,6 +100,10 @@ Checksums are simple sums of bytes, header checksum is sum of 3 header bytes, pa
 ### Header - 0x F5 0E 04 7
 ### Payload:
 * Main deployment altitude (float - 4bytes)
+
+## 0x08 - Send Ext GNSS data 
+### Header - 0x F5 0F 12 16
+### Payload:
 
 
 # Packet types - Rx:
